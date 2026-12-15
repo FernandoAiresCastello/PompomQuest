@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://kmvowkouasua"]
+
+[ext_resource type="Script" uid="uid://d0hmijhwamo3k" path="res://Entities/Speech/speech.gd" id="1_t88fi"]
+[ext_resource type="FontFile" uid="uid://dbank0bwvjrla" path="res://Fonts/PetMe.ttf" id="2_t88fi"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vhiwt"]
+bg_color = Color(0.875, 0.875, 0.875, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+expand_margin_left = 4.0
+expand_margin_top = 4.0
+expand_margin_right = 4.0
+expand_margin_bottom = 4.0
+anti_aliasing = false
+
+[node name="Speech" type="PanelContainer" unique_id=79752704]
+offset_right = 69.0
+offset_bottom = 21.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_vhiwt")
+script = ExtResource("1_t88fi")
+
+[node name="Label" type="Label" parent="." unique_id=598094808]
+custom_minimum_size = Vector2(1, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.00390625, 0.00390625, 0.00390625, 1)
+theme_override_fonts/font = ExtResource("2_t88fi")
+theme_override_font_sizes/font_size = 8
+text = "Test"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+minimum_font_size = 14

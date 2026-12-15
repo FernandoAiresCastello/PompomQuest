@@ -1,0 +1,526 @@
+[gd_scene format=3 uid="uid://bsjc6qblekgku"]
+
+[ext_resource type="Script" uid="uid://dd08rurcpo0vp" path="res://Levels/Main/main.gd" id="1_wwusm"]
+[ext_resource type="AudioStream" uid="uid://bkdci08nd0p55" path="res://Music/music.wav" id="2_1xcqy"]
+[ext_resource type="Texture2D" uid="uid://b73f4pnjjuj3j" path="res://Art/0.png" id="3_wwusm"]
+[ext_resource type="PackedScene" uid="uid://bbinatr6v1jh7" path="res://Entities/Scenery/grass.tscn" id="4_42hun"]
+[ext_resource type="FontFile" uid="uid://cjt2xwnnhjbh2" path="res://Fonts/intellivision.ttf" id="5_1xcqy"]
+[ext_resource type="PackedScene" uid="uid://cpb00vhdus12p" path="res://Entities/Scenery/tree.tscn" id="5_s64ld"]
+[ext_resource type="PackedScene" uid="uid://oh4180i8k6ll" path="res://Entities/Player/player.tscn" id="6_0e5br"]
+[ext_resource type="PackedScene" uid="uid://bghmx47buvnrk" path="res://Entities/Npc/npc.tscn" id="7_dsjo7"]
+[ext_resource type="PackedScene" uid="uid://5nlvcmq6mm8i" path="res://Entities/Npc2/npc2.tscn" id="9_ps7fb"]
+
+[node name="Root" type="Node2D" unique_id=1404751898]
+script = ExtResource("1_wwusm")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1670116584]
+
+[node name="PompomCounter" type="Label" parent="CanvasLayer" unique_id=1807783691]
+unique_name_in_owner = true
+visible = false
+offset_left = 19.0
+offset_top = 17.0
+offset_right = 116.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.40784314)
+theme_override_fonts/font = ExtResource("5_1xcqy")
+theme_override_font_sizes/font_size = 16
+text = "Score"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1974724148]
+stream = ExtResource("2_1xcqy")
+volume_db = 6.0
+max_distance = 4096.0
+
+[node name="Background" type="TextureRect" parent="." unique_id=1893765540]
+offset_left = -1160.0
+offset_top = -933.0
+offset_right = 1996.0
+offset_bottom = 1354.0
+texture = ExtResource("3_wwusm")
+stretch_mode = 1
+
+[node name="Player" parent="." unique_id=369728773 groups=["player"] instance=ExtResource("6_0e5br")]
+unique_name_in_owner = true
+z_index = 5
+position = Vector2(315, 241)
+max_speed = 150.0
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1583619945]
+zoom = Vector2(1.5, 1.5)
+limit_left = -1150
+limit_top = -910
+limit_right = 1980
+limit_bottom = 1350
+
+[node name="Grass24" parent="Player/Camera2D" unique_id=1672604518 instance=ExtResource("4_42hun")]
+position = Vector2(1600, 491)
+metadata/_scene_painted = true
+
+[node name="Grass" type="Node2D" parent="." unique_id=1482410978]
+
+[node name="Grass4" parent="Grass" unique_id=592574801 instance=ExtResource("4_42hun")]
+position = Vector2(364.28452, 129.81592)
+metadata/_scene_painted = true
+
+[node name="Grass5" parent="Grass" unique_id=489255050 instance=ExtResource("4_42hun")]
+position = Vector2(602.4513, 280.0789)
+metadata/_scene_painted = true
+
+[node name="Grass6" parent="Grass" unique_id=2082324832 instance=ExtResource("4_42hun")]
+position = Vector2(405, 508)
+metadata/_scene_painted = true
+
+[node name="Grass9" parent="Grass" unique_id=619020436 instance=ExtResource("4_42hun")]
+position = Vector2(124.61511, 447.62207)
+metadata/_scene_painted = true
+
+[node name="Grass10" parent="Grass" unique_id=37301732 instance=ExtResource("4_42hun")]
+position = Vector2(-1011, -626)
+metadata/_scene_painted = true
+
+[node name="Grass11" parent="Grass" unique_id=2091782540 instance=ExtResource("4_42hun")]
+position = Vector2(87.04938, 114.038315)
+metadata/_scene_painted = true
+
+[node name="Grass12" parent="Grass" unique_id=1527453637 instance=ExtResource("4_42hun")]
+position = Vector2(173, -364)
+metadata/_scene_painted = true
+
+[node name="Grass13" parent="Grass" unique_id=688307922 instance=ExtResource("4_42hun")]
+position = Vector2(-829, -889)
+metadata/_scene_painted = true
+
+[node name="Grass14" parent="Grass" unique_id=591953182 instance=ExtResource("4_42hun")]
+position = Vector2(541.59485, 28.388428)
+metadata/_scene_painted = true
+
+[node name="Grass15" parent="Grass" unique_id=1838459170 instance=ExtResource("4_42hun")]
+position = Vector2(537.0869, 208.70398)
+metadata/_scene_painted = true
+
+[node name="Grass16" parent="Grass" unique_id=532465212 instance=ExtResource("4_42hun")]
+position = Vector2(501.02383, 355.21036)
+metadata/_scene_painted = true
+
+[node name="Grass17" parent="Grass" unique_id=1194375674 instance=ExtResource("4_42hun")]
+position = Vector2(350, 691)
+metadata/_scene_painted = true
+
+[node name="Grass18" parent="Grass" unique_id=2085949773 instance=ExtResource("4_42hun")]
+position = Vector2(-995, 594)
+metadata/_scene_painted = true
+
+[node name="Grass19" parent="Grass" unique_id=578285831 instance=ExtResource("4_42hun")]
+position = Vector2(298.16882, 267.30652)
+metadata/_scene_painted = true
+
+[node name="Grass20" parent="Grass" unique_id=1692276151 instance=ExtResource("4_42hun")]
+position = Vector2(-618, -610)
+metadata/_scene_painted = true
+
+[node name="Grass21" parent="Grass" unique_id=917460660 instance=ExtResource("4_42hun")]
+position = Vector2(-327, -358)
+metadata/_scene_painted = true
+
+[node name="Grass22" parent="Grass" unique_id=1592890640 instance=ExtResource("4_42hun")]
+position = Vector2(-708, -279)
+metadata/_scene_painted = true
+
+[node name="Grass23" parent="Grass" unique_id=118615552 instance=ExtResource("4_42hun")]
+position = Vector2(-978, 1233)
+metadata/_scene_painted = true
+
+[node name="Grass24" parent="Grass" unique_id=1172070376 instance=ExtResource("4_42hun")]
+position = Vector2(-45, 949)
+metadata/_scene_painted = true
+
+[node name="Grass25" parent="Grass" unique_id=1595154075 instance=ExtResource("4_42hun")]
+position = Vector2(1404, 1263)
+metadata/_scene_painted = true
+
+[node name="Grass26" parent="Grass" unique_id=1919699732 instance=ExtResource("4_42hun")]
+position = Vector2(770, 1324)
+metadata/_scene_painted = true
+
+[node name="Grass27" parent="Grass" unique_id=50473472 instance=ExtResource("4_42hun")]
+position = Vector2(498, 1043)
+metadata/_scene_painted = true
+
+[node name="Grass28" parent="Grass" unique_id=58591666 instance=ExtResource("4_42hun")]
+position = Vector2(1845, 1113)
+metadata/_scene_painted = true
+
+[node name="Grass29" parent="Grass" unique_id=1636949011 instance=ExtResource("4_42hun")]
+position = Vector2(1254, 937)
+metadata/_scene_painted = true
+
+[node name="Grass30" parent="Grass" unique_id=461318997 instance=ExtResource("4_42hun")]
+position = Vector2(1940, -871)
+metadata/_scene_painted = true
+
+[node name="Grass31" parent="Grass" unique_id=107722270 instance=ExtResource("4_42hun")]
+position = Vector2(821, -461)
+metadata/_scene_painted = true
+
+[node name="Grass32" parent="Grass" unique_id=2094611158 instance=ExtResource("4_42hun")]
+position = Vector2(896, -832)
+metadata/_scene_painted = true
+
+[node name="Grass33" parent="Grass" unique_id=1176076358 instance=ExtResource("4_42hun")]
+position = Vector2(187, -752)
+metadata/_scene_painted = true
+
+[node name="Grass34" parent="Grass" unique_id=148731325 instance=ExtResource("4_42hun")]
+position = Vector2(399, -541)
+metadata/_scene_painted = true
+
+[node name="Grass35" parent="Grass" unique_id=94538881 instance=ExtResource("4_42hun")]
+position = Vector2(547, -198)
+metadata/_scene_painted = true
+
+[node name="Grass36" parent="Grass" unique_id=830298540 instance=ExtResource("4_42hun")]
+position = Vector2(1289, -237)
+metadata/_scene_painted = true
+
+[node name="Grass37" parent="Grass" unique_id=1139970670 instance=ExtResource("4_42hun")]
+position = Vector2(-583.8303, 289.9905)
+metadata/_scene_painted = true
+
+[node name="Grass38" parent="Grass" unique_id=813139582 instance=ExtResource("4_42hun")]
+position = Vector2(-583.8303, 288.21893)
+metadata/_scene_painted = true
+
+[node name="Grass39" parent="Grass" unique_id=1487411889 instance=ExtResource("4_42hun")]
+position = Vector2(-311.0099, 410.45667)
+metadata/_scene_painted = true
+
+[node name="Grass40" parent="Grass" unique_id=1396629161 instance=ExtResource("4_42hun")]
+position = Vector2(-860.1939, 344.9089)
+metadata/_scene_painted = true
+
+[node name="Grass41" parent="Grass" unique_id=295394799 instance=ExtResource("4_42hun")]
+position = Vector2(-860.1939, 343.13736)
+metadata/_scene_painted = true
+
+[node name="Grass42" parent="Grass" unique_id=860853962 instance=ExtResource("4_42hun")]
+position = Vector2(-757.44336, 628.3587)
+metadata/_scene_painted = true
+
+[node name="Grass43" parent="Grass" unique_id=1832864607 instance=ExtResource("4_42hun")]
+position = Vector2(-698.9818, 1071.249)
+metadata/_scene_painted = true
+
+[node name="Grass44" parent="Grass" unique_id=1723855480 instance=ExtResource("4_42hun")]
+position = Vector2(-341.12646, 708.0789)
+metadata/_scene_painted = true
+
+[node name="Grass45" parent="Grass" unique_id=302401412 instance=ExtResource("4_42hun")]
+position = Vector2(-447.42017, 954.3259)
+metadata/_scene_painted = true
+
+[node name="Grass46" parent="Grass" unique_id=511958477 instance=ExtResource("4_42hun")]
+position = Vector2(-218.8888, 1236.0042)
+metadata/_scene_painted = true
+
+[node name="Grass47" parent="Grass" unique_id=1822246816 instance=ExtResource("4_42hun")]
+position = Vector2(183.25562, 1303.3235)
+metadata/_scene_painted = true
+
+[node name="Grass48" parent="Grass" unique_id=379296817 instance=ExtResource("4_42hun")]
+position = Vector2(227.54468, 987.9856)
+metadata/_scene_painted = true
+
+[node name="Grass49" parent="Grass" unique_id=859933966 instance=ExtResource("4_42hun")]
+position = Vector2(744.841, 855.1185)
+metadata/_scene_painted = true
+
+[node name="Grass50" parent="Grass" unique_id=1825110673 instance=ExtResource("4_42hun")]
+position = Vector2(1577.4746, 1012.7874)
+metadata/_scene_painted = true
+
+[node name="Grass51" parent="Grass" unique_id=861321628 instance=ExtResource("4_42hun")]
+position = Vector2(1731.6005, 545.09534)
+metadata/_scene_painted = true
+
+[node name="Grass52" parent="Grass" unique_id=1228498196 instance=ExtResource("4_42hun")]
+position = Vector2(1731.6005, 543.3237)
+metadata/_scene_painted = true
+
+[node name="Grass53" parent="Grass" unique_id=637824899 instance=ExtResource("4_42hun")]
+position = Vector2(1480.0388, 359.08136)
+metadata/_scene_painted = true
+
+[node name="Grass54" parent="Grass" unique_id=101238907 instance=ExtResource("4_42hun")]
+position = Vector2(1480.0388, 359.08136)
+metadata/_scene_painted = true
+
+[node name="Grass55" parent="Grass" unique_id=37486878 instance=ExtResource("4_42hun")]
+position = Vector2(1324.1415, 107.519714)
+metadata/_scene_painted = true
+
+[node name="Grass56" parent="Grass" unique_id=938126235 instance=ExtResource("4_42hun")]
+position = Vector2(890.10895, 213.81335)
+metadata/_scene_painted = true
+
+[node name="Grass57" parent="Grass" unique_id=542132119 instance=ExtResource("4_42hun")]
+position = Vector2(796.21625, 467.1466)
+metadata/_scene_painted = true
+
+[node name="Grass58" parent="Grass" unique_id=188655722 instance=ExtResource("4_42hun")]
+position = Vector2(1859.153, 34.88568)
+metadata/_scene_painted = true
+
+[node name="Grass59" parent="Grass" unique_id=768565626 instance=ExtResource("4_42hun")]
+position = Vector2(1753.0204, -290.92065)
+metadata/_scene_painted = true
+
+[node name="Grass60" parent="Grass" unique_id=1359243438 instance=ExtResource("4_42hun")]
+position = Vector2(1753.0204, -292.53113)
+metadata/_scene_painted = true
+
+[node name="Grass61" parent="Grass" unique_id=1976948791 instance=ExtResource("4_42hun")]
+position = Vector2(1616.127, -798.2313)
+metadata/_scene_painted = true
+
+[node name="Grass62" parent="Grass" unique_id=510056113 instance=ExtResource("4_42hun")]
+position = Vector2(1120.0897, -650.0644)
+metadata/_scene_painted = true
+
+[node name="Grass63" parent="Grass" unique_id=538438676 instance=ExtResource("4_42hun")]
+position = Vector2(921.997, -257.09998)
+metadata/_scene_painted = true
+
+[node name="Grass64" parent="Grass" unique_id=1605341364 instance=ExtResource("4_42hun")]
+position = Vector2(921.997, -258.71045)
+metadata/_scene_painted = true
+
+[node name="Grass65" parent="Grass" unique_id=1764136928 instance=ExtResource("4_42hun")]
+position = Vector2(-980.0158, -71.89142)
+metadata/_scene_painted = true
+
+[node name="Trees" type="Node2D" parent="." unique_id=458438153]
+
+[node name="Tree" parent="Trees" unique_id=829975617 instance=ExtResource("5_s64ld")]
+position = Vector2(48, 64)
+
+[node name="Tree2" parent="Trees" unique_id=1636638032 instance=ExtResource("5_s64ld")]
+position = Vector2(592, 96)
+
+[node name="Tree3" parent="Trees" unique_id=264018629 instance=ExtResource("5_s64ld")]
+position = Vector2(88, 368)
+
+[node name="Tree4" parent="Trees" unique_id=583399153 instance=ExtResource("5_s64ld")]
+position = Vector2(258, 511)
+
+[node name="Tree5" parent="Trees" unique_id=670657833 instance=ExtResource("5_s64ld")]
+position = Vector2(258, 136)
+
+[node name="Tree6" parent="Trees" unique_id=138779039 instance=ExtResource("5_s64ld")]
+position = Vector2(592, 400)
+
+[node name="Tree7" parent="Trees" unique_id=1809759343 instance=ExtResource("5_s64ld")]
+position = Vector2(439, 330)
+
+[node name="Tree8" parent="Trees" unique_id=1297078491 instance=ExtResource("5_s64ld")]
+position = Vector2(625.74207, 202.69345)
+metadata/_scene_painted = true
+
+[node name="Tree9" parent="Trees" unique_id=1783611368 instance=ExtResource("5_s64ld")]
+position = Vector2(1121, 417)
+metadata/_scene_painted = true
+
+[node name="Tree10" parent="Trees" unique_id=1369884618 instance=ExtResource("5_s64ld")]
+position = Vector2(20.933685, 465.65363)
+metadata/_scene_painted = true
+
+[node name="Tree11" parent="Trees" unique_id=695561401 instance=ExtResource("5_s64ld")]
+position = Vector2(694, -67)
+metadata/_scene_painted = true
+
+[node name="Tree12" parent="Trees" unique_id=974995450 instance=ExtResource("5_s64ld")]
+position = Vector2(161, -94)
+metadata/_scene_painted = true
+
+[node name="Tree13" parent="Trees" unique_id=1101681962 instance=ExtResource("5_s64ld")]
+position = Vector2(22.43631, 144.0909)
+metadata/_scene_painted = true
+
+[node name="Tree14" parent="Trees" unique_id=1369846424 instance=ExtResource("5_s64ld")]
+position = Vector2(465.712, 68.208115)
+metadata/_scene_painted = true
+
+[node name="Tree15" parent="Trees" unique_id=1728372218 instance=ExtResource("5_s64ld")]
+position = Vector2(899, 646)
+metadata/_scene_painted = true
+
+[node name="Tree16" parent="Trees" unique_id=1703266305 instance=ExtResource("5_s64ld")]
+position = Vector2(1678, 805)
+metadata/_scene_painted = true
+
+[node name="Tree17" parent="Trees" unique_id=1038650715 instance=ExtResource("5_s64ld")]
+position = Vector2(1376, 602)
+metadata/_scene_painted = true
+
+[node name="Tree18" parent="Trees" unique_id=1019841597 instance=ExtResource("5_s64ld")]
+position = Vector2(644, 1113)
+metadata/_scene_painted = true
+
+[node name="Tree19" parent="Trees" unique_id=695295720 instance=ExtResource("5_s64ld")]
+position = Vector2(1740, 311)
+metadata/_scene_painted = true
+
+[node name="Tree20" parent="Trees" unique_id=840083622 instance=ExtResource("5_s64ld")]
+position = Vector2(893, 1221)
+metadata/_scene_painted = true
+
+[node name="Tree21" parent="Trees" unique_id=1555189824 instance=ExtResource("5_s64ld")]
+position = Vector2(575.37006, 608.9)
+metadata/_scene_painted = true
+
+[node name="Tree22" parent="Trees" unique_id=1232610639 instance=ExtResource("5_s64ld")]
+position = Vector2(575.37006, 607.69)
+metadata/_scene_painted = true
+
+[node name="Tree23" parent="Trees" unique_id=1247029754 instance=ExtResource("5_s64ld")]
+position = Vector2(16.349976, 630.68)
+metadata/_scene_painted = true
+
+[node name="Tree24" parent="Trees" unique_id=1733258929 instance=ExtResource("5_s64ld")]
+position = Vector2(-162, 19)
+metadata/_scene_painted = true
+
+[node name="Tree25" parent="Trees" unique_id=1867375806 instance=ExtResource("5_s64ld")]
+position = Vector2(-758, 178)
+metadata/_scene_painted = true
+
+[node name="Tree26" parent="Trees" unique_id=614387848 instance=ExtResource("5_s64ld")]
+position = Vector2(-163.94, 548.4)
+metadata/_scene_painted = true
+
+[node name="Tree27" parent="Trees" unique_id=336451071 instance=ExtResource("5_s64ld")]
+position = Vector2(-519, 436)
+metadata/_scene_painted = true
+
+[node name="Tree28" parent="Trees" unique_id=1645012074 instance=ExtResource("5_s64ld")]
+position = Vector2(-510, 1177)
+metadata/_scene_painted = true
+
+[node name="Tree29" parent="Trees" unique_id=390966630 instance=ExtResource("5_s64ld")]
+position = Vector2(-904, 933)
+metadata/_scene_painted = true
+
+[node name="Tree31" parent="Trees" unique_id=753580417 instance=ExtResource("5_s64ld")]
+position = Vector2(1203, -466)
+metadata/_scene_painted = true
+
+[node name="Tree32" parent="Trees" unique_id=357965494 instance=ExtResource("5_s64ld")]
+position = Vector2(1121, -220)
+metadata/_scene_painted = true
+
+[node name="Tree33" parent="Trees" unique_id=1662495134 instance=ExtResource("5_s64ld")]
+position = Vector2(1562, -488)
+metadata/_scene_painted = true
+
+[node name="Tree34" parent="Trees" unique_id=1291021582 instance=ExtResource("5_s64ld")]
+position = Vector2(1495, -82)
+metadata/_scene_painted = true
+
+[node name="Tree35" parent="Trees" unique_id=1549947048 instance=ExtResource("5_s64ld")]
+position = Vector2(1829, -673)
+metadata/_scene_painted = true
+
+[node name="Tree36" parent="Trees" unique_id=433443206 instance=ExtResource("5_s64ld")]
+position = Vector2(1383, -786)
+metadata/_scene_painted = true
+
+[node name="Tree37" parent="Trees" unique_id=1334873059 instance=ExtResource("5_s64ld")]
+position = Vector2(755.66, 23.26001)
+metadata/_scene_painted = true
+
+[node name="Tree30" parent="Trees" unique_id=743023213 instance=ExtResource("5_s64ld")]
+position = Vector2(104.67999, 688.76)
+metadata/_scene_painted = true
+
+[node name="Tree38" parent="Trees" unique_id=1878662983 instance=ExtResource("5_s64ld")]
+position = Vector2(95, -588)
+metadata/_scene_painted = true
+
+[node name="Tree39" parent="Trees" unique_id=1812035048 instance=ExtResource("5_s64ld")]
+position = Vector2(-104, -693)
+metadata/_scene_painted = true
+
+[node name="Tree40" parent="Trees" unique_id=466281546 instance=ExtResource("5_s64ld")]
+position = Vector2(-1058, -689)
+metadata/_scene_painted = true
+
+[node name="Tree41" parent="Trees" unique_id=908515471 instance=ExtResource("5_s64ld")]
+position = Vector2(-867, -618)
+metadata/_scene_painted = true
+
+[node name="Tree42" parent="Trees" unique_id=2098205425 instance=ExtResource("5_s64ld")]
+position = Vector2(-960, -345)
+metadata/_scene_painted = true
+
+[node name="Tree43" parent="Trees" unique_id=759067750 instance=ExtResource("5_s64ld")]
+position = Vector2(-475, -790)
+metadata/_scene_painted = true
+
+[node name="Tree44" parent="Trees" unique_id=2010154597 instance=ExtResource("5_s64ld")]
+position = Vector2(-102, -331)
+metadata/_scene_painted = true
+
+[node name="Tree46" parent="Trees" unique_id=1903099492 instance=ExtResource("5_s64ld")]
+position = Vector2(1033, 86)
+metadata/_scene_painted = true
+
+[node name="Tree47" parent="Trees" unique_id=786208749 instance=ExtResource("5_s64ld")]
+position = Vector2(338, -738)
+metadata/_scene_painted = true
+
+[node name="Tree48" parent="Trees" unique_id=1325518719 instance=ExtResource("5_s64ld")]
+position = Vector2(-201.45001, 267.68)
+metadata/_scene_painted = true
+
+[node name="Tree45" parent="Trees" unique_id=1221176954 instance=ExtResource("5_s64ld")]
+position = Vector2(-480, -130)
+metadata/_scene_painted = true
+
+[node name="Npcs" type="Node2D" parent="." unique_id=1553965120]
+
+[node name="Npc" parent="Npcs" unique_id=542092149 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(154, 197)
+dialog = "Hiya! I am a pompom! Find my friends! Give hello! Hurry up, they're a waiting!"
+
+[node name="Npc2" parent="Npcs" unique_id=318450183 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(770, 1297)
+dialog = "Hey listen! I'm a very shy pompom! Don't stare at me! I'm blushing!"
+
+[node name="Npc3" parent="Npcs" unique_id=882797654 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(-161, 906)
+dialog = "Hewwo! I am the smartest pompom in this land! Thanks for asking!"
+
+[node name="Npc4" parent="Npcs" unique_id=1538554889 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(1371, -407)
+dialog = "Huh??? How did ya find me??? We pompoms pride ourselves in our hiding prowess!"
+
+[node name="Npc5" parent="Npcs" unique_id=1134870762 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(255, -794)
+dialog = "Oh! You've found me, the funniest pompom there is! Hahahah!"
+
+[node name="Npc7" parent="Npcs" unique_id=274225239 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(-1021, -658)
+dialog = "Oh! Oh! Oh! Yes! What a surprise! I am glad of friend!"
+
+[node name="Npc6" parent="Npcs" unique_id=1686947199 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(-1001, 553)
+dialog = "Helo stranger! We pompoms are a happy bunch! We stick together no matter what!"
+
+[node name="Npc8" parent="Npcs" unique_id=1604655534 groups=["pompom"] instance=ExtResource("7_dsjo7")]
+position = Vector2(-282, -233)
+dialog = "Shoot! I have been discovered! This is embarassing for pompom! Yeaaauuuughhh!!!"
+
+[node name="Npc9" parent="Npcs" unique_id=873739567 instance=ExtResource("9_ps7fb")]
+position = Vector2(679, 541)
+dialog = "What? I am not a pompom"

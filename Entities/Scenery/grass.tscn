@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bbinatr6v1jh7"]
+
+[ext_resource type="Texture2D" uid="uid://bipko8t76a3lj" path="res://Art/8.png" id="1_e1kak"]
+
+[node name="Grass" type="Node2D" unique_id=1672604518]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=8646554]
+position = Vector2(-2.0000153, -4.0000305)
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("1_e1kak")

@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://5nlvcmq6mm8i"]
+
+[ext_resource type="Script" uid="uid://c6gk6yeufux71" path="res://Entities/Npc2/npc2.gd" id="1_xgjmv"]
+[ext_resource type="Texture2D" uid="uid://l7jxbsabyw2a" path="res://Art/13.png" id="2_yxomu"]
+[ext_resource type="Texture2D" uid="uid://djx0bbeyenye6" path="res://Art/14.png" id="3_y40gq"]
+[ext_resource type="PackedScene" uid="uid://kmvowkouasua" path="res://Entities/Speech/speech.tscn" id="4_umget"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_abqhh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_yxomu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_y40gq")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_85g3d"]
+radius = 53.009434
+
+[node name="Npc2" type="Area2D" unique_id=318450183]
+script = ExtResource("1_xgjmv")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=745189223]
+scale = Vector2(0.13, 0.13)
+sprite_frames = SubResource("SpriteFrames_abqhh")
+frame = 1
+frame_progress = 0.9058133
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1470315623]
+position = Vector2(-2, 4)
+shape = SubResource("CircleShape2D_85g3d")
+debug_color = Color(0.11796574, 0.73399675, 0.9490196, 0.41960785)
+
+[node name="SpeechBubble" parent="." unique_id=79752704 instance=ExtResource("4_umget")]
+visible = false
+offset_left = -89.0
+offset_top = -70.0
+offset_right = 105.0
+offset_bottom = -55.0

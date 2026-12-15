@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://bj1dyii2ldhf0"]
+
+[ext_resource type="Script" uid="uid://jbc30fh5o0x2" path="res://Levels/Ending/ending.gd" id="1_17www"]
+[ext_resource type="Texture2D" uid="uid://b73f4pnjjuj3j" path="res://Art/0.png" id="1_wwknc"]
+[ext_resource type="AudioStream" uid="uid://cird27prnlv7d" path="res://Music/ending.wav" id="2_r2j2t"]
+[ext_resource type="PackedScene" uid="uid://bghmx47buvnrk" path="res://Entities/Npc/npc.tscn" id="4_6xvjp"]
+[ext_resource type="FontFile" uid="uid://dbank0bwvjrla" path="res://Fonts/PetMe.ttf" id="4_r2j2t"]
+[ext_resource type="PackedScene" uid="uid://oh4180i8k6ll" path="res://Entities/Player/player.tscn" id="6_4rok5"]
+
+[node name="Ending" type="Node2D" unique_id=408656934]
+script = ExtResource("1_17www")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1337789301]
+stream = ExtResource("2_r2j2t")
+volume_db = 10.8
+autoplay = true
+max_distance = 4096.0
+
+[node name="Background" type="TextureRect" parent="." unique_id=1041603771]
+offset_left = -1160.0
+offset_top = -933.0
+offset_right = 1996.0
+offset_bottom = 1354.0
+texture = ExtResource("1_wwknc")
+stretch_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=517962684]
+offset_left = 55.0
+offset_top = 76.0
+offset_right = 586.0
+offset_bottom = 158.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("4_r2j2t")
+theme_override_font_sizes/font_size = 24
+text = "Wowza! You've met all pompom friends! I am impressed! Goodbye!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Npc" parent="." unique_id=318450183 instance=ExtResource("4_6xvjp")]
+position = Vector2(75, 339)
+
+[node name="Npc2" parent="." unique_id=249912765 instance=ExtResource("4_6xvjp")]
+position = Vector2(148, 296)
+metadata/_scene_painted = true
+
+[node name="Npc3" parent="." unique_id=511115831 instance=ExtResource("4_6xvjp")]
+position = Vector2(207, 348)
+metadata/_scene_painted = true
+
+[node name="Npc4" parent="." unique_id=958730924 instance=ExtResource("4_6xvjp")]
+position = Vector2(269, 300)
+metadata/_scene_painted = true
+
+[node name="Npc5" parent="." unique_id=1684901975 instance=ExtResource("4_6xvjp")]
+position = Vector2(332, 354)
+metadata/_scene_painted = true
+
+[node name="Npc6" parent="." unique_id=969909128 instance=ExtResource("4_6xvjp")]
+position = Vector2(394, 298)
+metadata/_scene_painted = true
+
+[node name="Npc7" parent="." unique_id=1838684606 instance=ExtResource("4_6xvjp")]
+position = Vector2(456, 353)
+metadata/_scene_painted = true
+
+[node name="Npc8" parent="." unique_id=1185639249 instance=ExtResource("4_6xvjp")]
+position = Vector2(527, 303)
+metadata/_scene_painted = true
+
+[node name="Npc9" parent="." unique_id=1754874719 instance=ExtResource("4_6xvjp")]
+position = Vector2(575, 355)
+metadata/_scene_painted = true
+
+[node name="Npc10" parent="." unique_id=1829017156 instance=ExtResource("4_6xvjp")]
+position = Vector2(325, 247)
+metadata/_scene_painted = true
+
+[node name="Player" parent="." unique_id=1511311719 instance=ExtResource("6_4rok5")]
+position = Vector2(170, 432)

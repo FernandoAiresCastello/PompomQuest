@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cmhr202cbb24i"]
+
+[ext_resource type="Script" uid="uid://ttgfs8iv7wng" path="res://Entities/TitleCard/title_card.gd" id="1_mjg0o"]
+[ext_resource type="Texture2D" uid="uid://b42xk8ip27foj" path="res://Art/18.png" id="2_tyk1q"]
+
+[node name="TitleCard" type="Node2D" unique_id=1277133958]
+script = ExtResource("1_mjg0o")
+
+[node name="18" type="Sprite2D" parent="." unique_id=2140544354]
+position = Vector2(0, 3)
+scale = Vector2(0.2214795, 0.22147948)
+texture = ExtResource("2_tyk1q")

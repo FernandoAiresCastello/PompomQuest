@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cpb00vhdus12p"]
+
+[ext_resource type="Texture2D" uid="uid://c42foogb3r7b" path="res://Art/6.png" id="1_avsvi"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tbgi4"]
+radius = 16.0
+height = 56.0
+
+[node name="Tree" type="StaticBody2D" unique_id=829975617]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=409347605]
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("1_avsvi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=541821884]
+position = Vector2(1, -3)
+shape = SubResource("CapsuleShape2D_tbgi4")
