@@ -33,6 +33,7 @@
     {"id":{"name":"obj_not_pompom","path":"objects/obj_not_pompom/obj_not_pompom.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_pompom","path":"objects/obj_pompom/obj_pompom.yy",},},
+    {"id":{"name":"obj_score","path":"objects/obj_score/obj_score.yy",},},
     {"id":{"name":"obj_tree","path":"objects/obj_tree/obj_tree.yy",},},
     {"id":{"name":"room_1","path":"rooms/room_1/room_1.yy",},},
     {"id":{"name":"mus_ending","path":"sounds/mus_ending/mus_ending.yy",},},

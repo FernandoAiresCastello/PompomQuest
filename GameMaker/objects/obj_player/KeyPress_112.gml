@@ -1,0 +1,1 @@
+pompoms_met = instance_number(obj_pompom)
