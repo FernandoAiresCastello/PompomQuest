@@ -6,8 +6,8 @@
   "name":"obj_tree",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"rm_main",
+    "path":"folders/Objects/rm_main.yy",
   },
   "parentObjectId":null,
   "persistent":false,

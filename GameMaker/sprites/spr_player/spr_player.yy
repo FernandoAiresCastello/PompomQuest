@@ -46,8 +46,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"Sprites",
-    "path":"folders/Sprites.yy",
+    "name":"room_main",
+    "path":"folders/Sprites/room_main.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
