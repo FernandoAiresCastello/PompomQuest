@@ -1,0 +1,1 @@
+dialog_text = "Helo stranger! We pompoms are a happy bunch! We stick together no matter what!"

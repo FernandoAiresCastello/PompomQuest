@@ -1,0 +1,1 @@
+dialog_text = "Shoot! I have been discovered! This is embarassing for pompom! Yeaaauuuughhh!!!"

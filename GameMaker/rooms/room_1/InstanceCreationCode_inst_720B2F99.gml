@@ -1,0 +1,1 @@
+dialog_text = "Oh! You've found me, the funniest pompom there is! Hahahah!"

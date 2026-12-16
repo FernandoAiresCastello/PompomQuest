@@ -1,0 +1,1 @@
+dialog_text = "Hey listen! I'm a very shy pompom! Don't stare at me! I'm blushing!"

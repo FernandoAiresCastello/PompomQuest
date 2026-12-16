@@ -1,0 +1,1 @@
+dialog_text = "Ayayay! Yes! I am a pompom! The cutest pompom in fact! Heehee! *blushes*"

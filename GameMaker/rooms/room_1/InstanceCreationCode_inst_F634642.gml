@@ -1,0 +1,1 @@
+dialog_text = "Hewwo! I am the smartest pompom in this land! Thanks for asking!"

@@ -1,0 +1,1 @@
+dialog_text = "What? I am not a pompom."

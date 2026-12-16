@@ -1,0 +1,1 @@
+dialog_text = "Oh! Oh! Oh! Yes! What a surprise! I am glad of friend!"

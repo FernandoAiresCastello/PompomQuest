@@ -1,0 +1,1 @@
+dialog_text = "Opa! Meep meep! We pompoms love to meep meep! Let's go with fun!"

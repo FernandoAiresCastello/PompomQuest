@@ -53,3 +53,10 @@ if (!place_meeting(x, next_y, obj_tree)) {
 else {
     vy = 0;
 }
+
+// Clamp movement inside room
+var hw = sprite_get_width(sprite_index) * 0.5;
+var hh = sprite_get_height(sprite_index) * 0.5;
+
+x = clamp(x, hw, room_width - hw);
+y = clamp(y, hh, room_height - hh);

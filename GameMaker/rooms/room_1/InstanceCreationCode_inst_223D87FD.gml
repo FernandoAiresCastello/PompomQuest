@@ -1,0 +1,1 @@
+dialog_text = "Huh??? How did ya find me??? We pompoms pride ourselves in our hiding prowess!"
